@@ -1,0 +1,714 @@
+8.0s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.0s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.0s 3 0.00s - to python to disable frozen modules.
+8.0s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.8s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.8s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.8s 7 0.00s - to python to disable frozen modules.
+8.8s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+13.5s 9 [?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/166.0 kB[0m [31m?[0m eta [36m-:--:--[0m[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m166.0/166.0 kB[0m [31m7.8 MB/s[0m eta [36m0:00:00[0m
+20.1s 10 [?25hCPU cores: 4
+20.1s 11 RAM: 33.7 GB
+32.5s 12 ✅ All imports OK | N_JOBS: -1
+32.6s 13 ✅ Configuration loaded — every flag above is the single source of truth for it.
+32.6s 14 FORCE_DOWNLOAD                   = False
+32.6s 15 HOLDOUT_LAST_SUBJECT             = False
+32.6s 16 TARGET_SFREQ                     = 100
+32.6s 17 CROP_WAKE                        = True
+32.6s 18 CROP_WAKE_MINS                   = 30
+32.6s 19 CONTEXT_WINDOW                   = 2
+32.6s 20 USE_SPINDLE_KCOMPLEX_FEATURES    = True
+32.6s 21 Force_Feature_Extract            = False
+32.6s 22 USE_SMOTE                        = False
+32.6s 23 USE_SIGNAL_AUGMENTATION          = True
+32.6s 24 AUGMENTATION_COMPARE_ALL         = False
+32.6s 25 AUGMENTATION_METHOD              = none
+32.6s 26 AUGMENTATION_TARGET              = minority
+32.6s 27 AUGMENTATION_STRENGTH            = medium
+32.6s 28 AUGMENTATION_MAX_RATIO           = 3.0
+32.6s 29 EXCLUDED_FEATURE_GROUPS          = ['Alpha Dominance', 'EEG-EOG Proxy', 'Multi-Scale Entropy', 'Phase-Amplitude Coupling', 'Slow-Wave Morphology', 'Time Reversibility']
+32.6s 30 SAVE_EDATA_CACHE                 = True
+32.6s 31 LOAD_EDATA_CACHE                 = True
+32.6s 32 RETRAIN_AFTER_AUGMENTATION       = False
+32.6s 33 RETUNE_RF_AFTER_AUGMENTATION     = False
+32.6s 34 RETUNE_XGB_AFTER_AUGMENTATION    = False
+32.6s 35 RETUNE_SVM_AFTER_AUGMENTATION    = False
+32.6s 36 TUNE_RF                          = False
+32.6s 37 TUNE_XGB                         = False
+32.6s 38 TUNE_SVM                         = False
+32.6s 39 FORCE_RETRAIN                    = True
+32.6s 40 RUN_ABLATION                     = False
+32.6s 41 RUN_ABLATION_RETRAIN             = False
+32.6s 42 RUN_ABLATION_RETUNE              = False
+32.6s 43 RUN_LOSO_CV                      = False
+32.6s 44 RUN_NESTED_CV                    = False
+32.6s 45 RUN_CROSS_DATASET_VALIDATION     = True
+32.6s 46 EDA_SUBJECT_IDX                  = 0
+32.6s 47 N_TEMPORAL_CTX_FEATS             = 4
+32.6s 48 N1_SMOTE_ENABLED                 = True
+32.6s 49 N1_SMOTE_THRESH                  = 0.1
+32.6s 50 N1_SMOTE_RATIO                   = 2.4
+32.6s 51 SUBJECT_WISE_NORM                = True
+32.6s 52 XV_PER_SUBJECT_NORM              = False
+32.6s 53 HMM_EMISSION_FLOOR               = 0.0001
+32.6s 54 FINAL_MODEL_BALANCED_WEIGHTS     = False
+32.6s 55 EOG_FEATURES_ENABLED             = False
+32.6s 56 EMG_FEATURES_ENABLED             = False
+32.6s 57 FINAL_MODEL_N1_SMOTE             = True
+32.8s 58 Found 42 EDF files locally in /kaggle/input/datasets/sh1vmpatel/eeg-data/EEG_DATA
+32.8s 59 Total EDF files available: 42
+32.8s 60 PSG-Hypnogram pairs found: 21
+32.8s 61 SC4001E0-PSG.edf  |  SC4001EC-Hypnogram.edf
+32.8s 62 SC4011E0-PSG.edf  |  SC4011EH-Hypnogram.edf
+32.8s 63 SC4021E0-PSG.edf  |  SC4021EH-Hypnogram.edf
+33.0s 64 Loading 21 subjects...
+40.5s 65 [annotations_to_hypnogram] 836 annotations: 836 matched, 0 skipped
+41.2s 66 Saved: Results/EDA_Raw_Signal_Hypnogram.png
+41.2s 67 n_annotations: 153
+41.2s 68 unique descriptions: [np.str_('Sleep stage 1'), np.str_('Sleep stage 2'), np.str_('Sleep stage 3'), np.str_('Sleep stage 4'), np.str_('Sleep stage R'), np.str_('Sleep stage W')]
+41.2s 69 first 5 onsets: [28830. 30630. 30750. 31140. 31170.]
+41.2s 70 first 5 durations: [1800.  120.  390.   30.   30.]
+41.2s 71 Subject 0: 836 scored epochs = 7.0 hours | stage counts: {'W': 183, 'N1': 58, 'N2': 250, 'N3': 220, 'REM': 125}
+41.2s 72 ✅ Loaded 21 subjects | sfreq = 100 Hz (resampled target: 100 Hz)
+41.4s 73 ✅ Feature functions defined (spindle/K-complex detectors included)
+41.8s 74 Feature vector size check: 260 base features (spindle/K-complex ON)
+41.8s 75 With context_window=2: 1300 ctx-window features + 4 temporal-ctx = 1304 total per epoch
+41.9s 76 ✅ Augmentation library ready: ['amplitude_scale', 'gaussian_noise', 'time_shift', 'time_warp', 'baseline_wander', 'combined_random', 'combined_stacked']
+42.1s 77 Base features per epoch (full, unexcluded): 260
+42.1s 78 With context window=2: 1300
+42.1s 79 STFT                        :  32 features
+42.1s 80 Hilbert/Envelope            :  24 features
+42.1s 81 Fine-Grained Spectral       :  22 features
+42.1s 82 Band Power                  :  20 features
+42.1s 83 Nonlinear/Complexity        :  18 features
+42.1s 84 Temporal                    :  18 features
+42.1s 85 Statistical                 :  14 features
+42.1s 86 Spindle/K-Complex           :  14 features
+42.1s 87 CWT/Wavelet                 :  14 features
+42.1s 88 Cross-Channel Connectivity  :  14 features
+42.1s 89 Alpha Attenuation           :  12 features
+42.1s 90 Multi-Scale Entropy         :  10 features  [EXCLUDED]
+42.1s 91 Band Ratios                 :   6 features
+42.1s 92 Hjorth                      :   6 features
+42.1s 93 Cross-Channel               :   6 features
+42.1s 94 REM Activation              :   4 features
+42.1s 95 Slow-Wave Morphology        :   4 features  [EXCLUDED]
+42.1s 96 EEG-EMG Proxy               :   4 features
+42.1s 97 TKEO                        :   4 features
+42.1s 98 EEG-EOG Proxy               :   3 features  [EXCLUDED]
+42.1s 99 Spectral Entropy            :   2 features
+42.1s 100 Phase-Amplitude Coupling    :   2 features  [EXCLUDED]
+42.1s 101 REM Micro-dynamics          :   2 features
+42.1s 102 Alpha Burst Dynamics        :   2 features
+42.1s 103 Time Reversibility          :   2 features  [EXCLUDED]
+42.1s 104 Alpha Dominance             :   1 features  [EXCLUDED]
+42.3s 105 EXCLUDED_FEATURE_GROUPS=['Alpha Dominance', 'EEG-EOG Proxy', 'Multi-Scale Entropy', 'Phase-Amplitude Coupling', 'Slow-Wave Morphology', 'Time Reversibility'] -> 1198 of 1308 columns will be kept.
+53.5s 106 ✅ EDATA_CACHE loaded: 21 subjects ← /kaggle/input/datasets/sh1vmpatel/psg-sleep-artifracts/pipeline_artifacts/edata_cache.npz
+53.5s 107 sid_train / lidx_train reconstructed (14,308 train rows, 20 subjects)
+54.1s 108 ✅ Held-out subject artifacts loaded (subject id 20)
+54.1s 109 ✅ Artifacts loaded
+54.1s 110 X_train_res : (15523, 1198)  (natural distribution)
+54.1s 111 X_val       : (3066, 1198)  (real data, clean)
+54.1s 112 X_test      : (3067, 1198)  (real data, clean)
+54.1s 113 y_train dist: {'W': np.int64(2284), 'N1': np.int64(868), 'N2': np.int64(6440), 'N3': np.int64(2087), 'REM': np.int64(2629)}
+54.1s 114 y_val   dist: {'W': np.int64(490), 'N1': np.int64(186), 'N2': np.int64(1380), 'N3': np.int64(447), 'REM': np.int64(563)}
+54.1s 115 y_test  dist: {'W': np.int64(490), 'N1': np.int64(186), 'N2': np.int64(1380), 'N3': np.int64(447), 'REM': np.int64(564)}
+54.1s 116 y_train_res : {'W': np.int64(2284), 'N1': np.int64(2083), 'N2': np.int64(6440), 'N3': np.int64(2087), 'REM': np.int64(2629)}
+54.4s 117 Before SVMSMOTE — Train: [2284  868 6440 2087 2629]
+54.4s 118 USE_SMOTE=False — training on the natural (imbalanced) class distribution
+54.4s 119 Signal augmentation: selected method is "none" — no synthetic epochs added on top of SMOTE.
+54.4s 120 
+54.4s 121 N1 check: 868/14308 = 0.061 (threshold=0.1, enabled=True)
+54.4s 122 ⚠ N1 under-represented — targeted SVMSMOTE: 868 → 2083 (2.4× boost, capped at majority 6440)
+127.0s 123 ✅ N1 SMOTE applied — new dist: {'W': np.int64(2284), 'N1': np.int64(2083), 'N2': np.int64(6440), 'N3': np.int64(2087), 'REM': np.int64(2629)}
+127.0s 124 
+127.0s 125 ✅ CRITICAL FIXES:
+127.0s 126 ✓ NO synthetic data in val (3,066 real samples)
+127.0s 127 ✓ NO synthetic data in test (3,067 real samples)
+127.0s 128 ✓ SMOTE disabled (USE_SMOTE=False)
+127.0s 129 ✓ StandardScaler fitted on train, applied to val+test
+127.4s 130 Saved 23 artifacts to /kaggle/working/pipeline_artifacts:
+127.4s 131 X_holdout.npy                       4.8 MB
+127.4s 132 X_test.npy                          14.7 MB
+127.4s 133 X_test_scaled.npy                   14.7 MB
+127.4s 134 X_train.npy                         68.6 MB
+127.4s 135 X_train_res.npy                     74.4 MB
+127.4s 136 X_train_scaled.npy                  74.4 MB
+127.4s 137 X_val.npy                           14.7 MB
+127.4s 138 X_val_scaled.npy                    14.7 MB
+127.4s 139 Xr_holdout.npy                      12.1 MB
+127.4s 140 Xr_test.npy                         36.8 MB
+127.4s 141 Xr_train.npy                        171.7 MB
+127.4s 142 Xr_val.npy                          36.8 MB
+127.4s 143 holdout_subject_id.npy              0.0 MB
+127.4s 144 scaler.pkl                          0.0 MB
+127.4s 145 subject_ids.npy                     0.2 MB
+127.4s 146 test_idx.npy                        0.0 MB
+127.4s 147 train_idx.npy                       0.1 MB
+127.4s 148 val_idx.npy                         0.0 MB
+127.4s 149 y_holdout.npy                       0.0 MB
+127.4s 150 y_test.npy                          0.0 MB
+127.4s 151 y_train.npy                         0.1 MB
+127.4s 152 y_train_res.npy                     0.1 MB
+127.4s 153 y_val.npy                           0.0 MB
+127.6s 154 GroupKFold(5) — 20 training subjects
+127.6s 155 Original epochs: 14,308 | Synthetic: 1,215 | Total: 15,523
+127.6s 156 ✅ Subject-aware smoothing/hypnogram/SHAP helpers ready
+127.7s 157 Hyperparameter config ready.
+127.7s 158 RF  best (pre-tuning): {'class_weight': 'balanced', 'max_depth': 30, 'max_features': 'sqrt', 'min_samples_leaf': 2, 'min_samples_split': 5, 'n_estimators': 200}
+127.7s 159 XGB best (pre-tuning): {'colsample_bytree': np.float64(0.7142892690820424), 'gamma': np.float64(0.1711331923216198), 'learning_rate': np.float64(0.11854182420439002), 'max_depth': 10, 'min_child_weight': 5, 'n_estimators': 407, 'reg_alpha': np.float64(0.22419603304121424), 'reg_lambda': np.float64(3.158768529556319), 'subsample': np.float64(0.8053629079823468)}
+127.7s 160 SVM best (pre-tuning): {'C': 100, 'gamma': 'scale', 'kernel': 'rbf'}
+127.9s 161 ============================================================
+127.9s 162 PHASE 1 — Training base classifiers
+127.9s 163 ============================================================
+127.9s 164 [1a RF] Fitting with stored best params...
+207.7s 165 Done in 79.7s
+207.9s 166 
+207.9s 167 ============================================================
+207.9s 168 RF_Tuned (val)
+207.9s 169 ============================================================
+207.9s 170 Accuracy: 0.8849 | Kappa: 0.8384 | F1-macro: 0.8438
+207.9s 171 precision    recall  f1-score   support
+207.9s 172 
+207.9s 173 W       0.95      0.89      0.92       490
+207.9s 174 N1       0.59      0.63      0.61       186
+207.9s 175 N2       0.90      0.91      0.91      1380
+207.9s 176 N3       0.91      0.88      0.89       447
+207.9s 177 REM       0.87      0.90      0.89       563
+207.9s 178 
+207.9s 179 accuracy                           0.88      3066
+207.9s 180 macro avg       0.84      0.84      0.84      3066
+207.9s 181 weighted avg       0.89      0.88      0.89      3066
+207.9s 182 
+208.5s 183 Saved: Results/RF_Tuned_(val)_CM.png
+208.8s 184 [1b XGB] Fitting with stored best params...
+491.1s 185 Done in 282.3s
+491.1s 186 
+491.1s 187 ============================================================
+491.1s 188 XGB_Tuned (val)
+491.1s 189 ============================================================
+491.1s 190 Accuracy: 0.9103 | Kappa: 0.8741 | F1-macro: 0.8797
+491.1s 191 precision    recall  f1-score   support
+491.1s 192 
+491.1s 193 W       0.95      0.92      0.94       490
+491.1s 194 N1       0.70      0.72      0.71       186
+491.1s 195 N2       0.92      0.93      0.93      1380
+491.1s 196 N3       0.92      0.90      0.91       447
+491.1s 197 REM       0.92      0.92      0.92       563
+491.1s 198 
+491.1s 199 accuracy                           0.91      3066
+491.1s 200 macro avg       0.88      0.88      0.88      3066
+491.1s 201 weighted avg       0.91      0.91      0.91      3066
+491.1s 202 
+491.8s 203 Saved: Results/XGB_Tuned_(val)_CM.png
+492.0s 204 [1c SVM] Fitting with stored best params on subsample (cap=15 k)...
+918.5s 205 Done in 426.4s
+970.5s 206 
+970.5s 207 ============================================================
+970.5s 208 SVM_Tuned (val)
+970.5s 209 ============================================================
+970.5s 210 Accuracy: 0.8865 | Kappa: 0.8407 | F1-macro: 0.8464
+970.5s 211 precision    recall  f1-score   support
+970.5s 212 
+970.5s 213 W       0.90      0.92      0.91       490
+970.5s 214 N1       0.62      0.65      0.63       186
+970.5s 215 N2       0.90      0.91      0.91      1380
+970.5s 216 N3       0.90      0.87      0.88       447
+970.5s 217 REM       0.92      0.89      0.90       563
+970.5s 218 
+970.5s 219 accuracy                           0.89      3066
+970.5s 220 macro avg       0.85      0.85      0.85      3066
+970.5s 221 weighted avg       0.89      0.89      0.89      3066
+970.5s 222 
+971.0s 223 Saved: Results/SVM_Tuned_(val)_CM.png
+971.3s 224 Saved rf: 37.6 MB
+971.3s 225 Saved xgb: 3.6 MB
+971.3s 226 Saved svm: 63.8 MB
+971.3s 227 ✅ PHASE 1 COMPLETE — models saved to /kaggle/working/models/
+971.8s 228 Comparing OLD (pre-tuning) vs NEWLY-TUNED hyperparameters on the same val set...
+971.8s 229 ------------------------------------------------------------------------------
+971.8s 230 [RF] TUNE_RF=False this run — best_rf already IS the old/stored-params model.
+971.8s 231 [XGB] TUNE_XGB=False this run — best_xgb already IS the old/stored-params model.
+971.8s 232 [SVM] TUNE_SVM=False this run — best_svm already IS the old/stored-params model.
+971.8s 233 
+971.8s 234 ======================================================================================
+971.8s 235 OLD PARAMS vs NEWLY-TUNED PARAMS
+971.8s 236 ======================================================================================
+971.8s 237 No models were re-tuned this run (all TUNE_* flags were False) — nothing to compare.
+972.0s 238 PHASE 2 — Evaluating voting ensembles on VAL SET...
+1025.7s 239 Voting(RF_XGB_SVM)[2:2:1]                acc=0.9070  κ=0.8694  F1=0.8748
+1079.3s 240 Voting(RF_XGB_SVM)[2:1:2]                acc=0.8979  κ=0.8564  F1=0.8590
+1133.3s 241 Voting(RF_XGB_SVM)[1:2:2]                acc=0.9038  κ=0.8648  F1=0.8693
+1187.2s 242 Voting(RF_XGB_SVM)[1:2:1]                acc=0.9070  κ=0.8695  F1=0.8731
+1240.6s 243 Voting(RF_XGB_SVM)[1:1:1]                acc=0.9012  κ=0.8611  F1=0.8668
+1294.3s 244 Voting(RF_XGB_SVM)[2:1:1]                acc=0.9031  κ=0.8639  F1=0.8698
+1347.7s 245 Voting(RF_XGB_SVM)[1:1:2]                acc=0.9022  κ=0.8624  F1=0.8634
+1347.7s 246 ✅ PHASE 2 COMPLETE
+1347.9s 247 
+1347.9s 248 ========================================================================
+1347.9s 249 LEADERBOARD (Val Set) — ranked by composite (0.6*acc + 0.4*kappa)
+1347.9s 250 ========================================================================
+1347.9s 251 Model                                             Acc        κ       F1   Composite
+1347.9s 252 ----------------------------------------------------------------------------
+1347.9s 253 XGB (tuned)                                    0.9103   0.8741   0.8797      0.8958  ← BEST
+1347.9s 254 Voting(RF_XGB_SVM)[1:2:1]                      0.9070   0.8695   0.8731      0.8920
+1347.9s 255 Voting(RF_XGB_SVM)[2:2:1]                      0.9070   0.8694   0.8748      0.8920
+1347.9s 256 Voting(RF_XGB_SVM)[1:2:2]                      0.9038   0.8648   0.8693      0.8882
+1347.9s 257 Voting(RF_XGB_SVM)[2:1:1]                      0.9031   0.8639   0.8698      0.8874
+1347.9s 258 Voting(RF_XGB_SVM)[1:1:2]                      0.9022   0.8624   0.8634      0.8863
+1347.9s 259 Voting(RF_XGB_SVM)[1:1:1]                      0.9012   0.8611   0.8668      0.8852
+1347.9s 260 Voting(RF_XGB_SVM)[2:1:2]                      0.8979   0.8564   0.8590      0.8813
+1347.9s 261 SVM (tuned)                                    0.8865   0.8407   0.8464      0.8682
+1347.9s 262 RF (tuned)                                     0.8849   0.8384   0.8438      0.8663
+1347.9s 263 ========================================================================
+1347.9s 264 
+1347.9s 265 ★ BEST MODEL (val): XGB (tuned)
+1347.9s 266 Accuracy: 0.9103 | Kappa: 0.8741
+1348.9s 267 
+1348.9s 268 ============================================================
+1348.9s 269 FINAL EVALUATION ON HELD-OUT TEST SET
+1348.9s 270 ============================================================
+1348.9s 271 Test set: 3,067 real (not synthetic) epochs
+1348.9s 272 Best model: XGB (tuned)
+1348.9s 273 
+1348.9s 274 ============================================================
+1348.9s 275 XGB (tuned) (TEST)
+1348.9s 276 ============================================================
+1348.9s 277 Accuracy: 0.9185 | Kappa: 0.8849 | F1-macro: 0.8771
+1348.9s 278 precision    recall  f1-score   support
+1348.9s 279 
+1348.9s 280 W       0.94      0.93      0.93       490
+1348.9s 281 N1       0.70      0.62      0.66       186
+1348.9s 282 N2       0.92      0.96      0.94      1380
+1348.9s 283 N3       0.94      0.90      0.92       447
+1348.9s 284 REM       0.94      0.93      0.93       564
+1348.9s 285 
+1348.9s 286 accuracy                           0.92      3067
+1348.9s 287 macro avg       0.89      0.87      0.88      3067
+1348.9s 288 weighted avg       0.92      0.92      0.92      3067
+1348.9s 289 
+1349.6s 290 Saved: Results/XGB_(tuned)_(TEST)_CM.png
+1349.6s 291 
+1349.6s 292 ✅ FINAL TEST RESULTS:
+1349.6s 293 Accuracy : 0.9185
+1349.6s 294 Kappa    : 0.8849
+1349.6s 295 F1 macro : 0.8771
+1349.6s 296 Composite: 0.9050
+1349.6s 297 
+1349.6s 298 🎯 TARGET ACHIEVED: Accuracy ≥ 90% on clean test set!
+1351.5s 299 Variant                       Acc        κ   F1-mac   Composite
+1351.5s 300 --------------------------------------------------------------
+1351.5s 301 Raw (best model)          0.9185  0.8849  0.8771  0.9050
+1351.5s 302 HMM Viterbi               0.9094  0.8700  0.8542  0.8936
+1351.5s 303 Median Filter(k=7)        0.8370  0.7664  0.7694  0.8087
+1351.5s 304 Majority Vote(w=7)        0.8435  0.7749  0.7706  0.8161
+1351.5s 305 
+1351.5s 306 ★ SMOOTHING WINNER: Raw (best model)
+1351.5s 307 acc=0.9185  κ=0.8849
+1351.5s 308 (smoothing did not beat the raw best-model predictions on this test set —
+1351.5s 309 item 12: the hypnogram below is always plotted for the BEST MODEL,
+1351.5s 310 independent of which smoothing variant wins.)
+1351.5s 311 
+1351.5s 312 Illustrative hypnogram subject: id 19 (239 of their epochs were in the held-out test set; showing all 1523 of their dev-set epochs = 12.7h for a complete, gap-free night view)
+1351.9s 313 Saved: Results/Hypnogram_BestModel.png
+1351.9s 314 
+1351.9s 315 Stage counts — ground truth vs best-model prediction (this subject):
+1351.9s 316 stage  true_count  true_min  true_pct  pred_count  pred_min  pred_pct  diff_count
+1351.9s 317 W         241     120.5      15.8         239     119.5      15.7          -2
+1351.9s 318 N1          98      49.0       6.4          89      44.5       5.8          -9
+1351.9s 319 N2         667     333.5      43.8         693     346.5      45.5          26
+1351.9s 320 N3         234     117.0      15.4         226     113.0      14.8          -8
+1351.9s 321 REM         283     141.5      18.6         276     138.0      18.1          -7
+1352.6s 322 Saved: Results/Smoothing_Hypnogram.png
+1352.7s 323 Base features per epoch (active, after EXCLUDED_FEATURE_GROUPS): 238
+1352.7s 324 With context window=2: 1190
+1352.7s 325 (permanently excluded: ['Alpha Dominance', 'EEG-EOG Proxy', 'Multi-Scale Entropy', 'Phase-Amplitude Coupling', 'Slow-Wave Morphology', 'Time Reversibility'] — see config cell, Part I.5)
+1352.7s 326 STFT                        :  32 features
+1352.7s 327 Hilbert/Envelope            :  24 features
+1352.7s 328 Fine-Grained Spectral       :  22 features
+1352.7s 329 Band Power                  :  20 features
+1352.7s 330 Nonlinear/Complexity        :  18 features
+1352.7s 331 Temporal                    :  18 features
+1352.7s 332 Statistical                 :  14 features
+1352.7s 333 Spindle/K-Complex           :  14 features
+1352.7s 334 CWT/Wavelet                 :  14 features
+1352.7s 335 Cross-Channel Connectivity  :  14 features
+1352.7s 336 Alpha Attenuation           :  12 features
+1352.7s 337 Band Ratios                 :   6 features
+1352.7s 338 Hjorth                      :   6 features
+1352.7s 339 Cross-Channel               :   6 features
+1352.7s 340 REM Activation              :   4 features
+1352.7s 341 EEG-EMG Proxy               :   4 features
+1352.7s 342 TKEO                        :   4 features
+1352.7s 343 Spectral Entropy            :   2 features
+1352.7s 344 REM Micro-dynamics          :   2 features
+1352.7s 345 Alpha Burst Dynamics        :   2 features
+1352.9s 346 Skipped (no groups were flagged for removal).
+1353.0s 347 Skipped (no groups were flagged for removal, or RUN_ABLATION_RETRAIN=False).
+1353.1s 348 No ablation-verified reduced model available to save this run (needs RUN_ABLATION_RETRAIN=True and at least one group flagged for removal). Skipped.
+1353.2s 349 Running leakage-free 5-fold CV (RF, XGB, and the best/winning model)...
+1640.9s 350 
+1640.9s 351 [RF (tuned)]  (287s)
+1640.9s 352 accuracy            : train=0.9948±0.0005  val=0.8437±0.0250
+1640.9s 353 balanced_accuracy   : train=0.9973±0.0002  val=0.7630±0.0348
+1640.9s 354 f1_macro            : train=0.9955±0.0004  val=0.7705±0.0355
+2497.3s 355 
+2497.3s 356 [XGB (tuned)]  (857s)
+2497.3s 357 accuracy            : train=1.0000±0.0000  val=0.8456±0.0240
+2497.3s 358 balanced_accuracy   : train=1.0000±0.0000  val=0.7723±0.0329
+2497.3s 359 f1_macro            : train=1.0000±0.0000  val=0.7773±0.0346
+2497.3s 360 
+2497.3s 361 ==============================================================================
+2497.3s 362 WHAT THIS MEANS: each row above is a genuinely subject-independent
+2497.3s 363 estimate (GroupKFold never lets a subject appear in both train and val
+2497.3s 364 within a fold). If this number is notably lower than the Part IV test-set
+2497.3s 365 accuracy, that gap is the cost of the epoch-level split sharing subjects
+2497.3s 366 across train/val/test — see Part XV for a single truly held-out subject.
+2497.3s 367 ==============================================================================
+2497.3s 368 
+2497.3s 369 ========================================================================
+2497.3s 370 LEAK-FREE CV SUMMARY (subject-independent generalisation estimate)
+2497.3s 371 ========================================================================
+2497.3s 372 Model                        val accuracy   val balanced_acc   val f1_macro
+2497.3s 373 RF (tuned)                  0.8437±0.0250      0.7630±0.0348  0.7705±0.0355
+2497.3s 374 XGB (tuned)                 0.8456±0.0240      0.7723±0.0329  0.7773±0.0346
+2497.3s 375 ========================================================================
+2497.4s 376 RUN_LOSO_CV=False — skipped.
+2497.5s 377 RUN_NESTED_CV=False (default) — skipped; see the markdown above for when to enable it. The leak-free GroupKFold CV in this Part already cross-validates the actual best model and is a much cheaper partial substitute.
+2953.5s 378 McNemar's Test — Optimal vs Rivals (test set):
+2953.5s 379 Model                                             chi2      p-val    Sig
+2953.5s 380 ------------------------------------------------------------------------
+2953.5s 381 RF (tuned)                                      37.295     0.0000      ✅
+2953.5s 382 SVM (tuned)                                     24.066     0.0000      ✅
+2953.5s 383 Voting(RF_XGB_SVM)[2:2:1]                        6.283     0.0122      ✅
+2953.5s 384 Voting(RF_XGB_SVM)[2:1:2]                        4.102     0.0428      ✅
+2953.5s 385 Voting(RF_XGB_SVM)[1:2:2]                        0.955     0.3284      ❌
+2953.5s 386 Voting(RF_XGB_SVM)[1:2:1]                        3.692     0.0547      ❌
+2953.5s 387 Voting(RF_XGB_SVM)[1:1:1]                        1.227     0.2679      ❌
+2953.5s 388 Voting(RF_XGB_SVM)[2:1:1]                        6.154     0.0131      ✅
+2953.5s 389 Voting(RF_XGB_SVM)[1:1:2]                        4.124     0.0423      ✅
+2953.5s 390 
+2953.5s 391 Significant wins: 6/9 rivals
+2953.5s 392 
+2953.5s 393 Bootstrap 95% CI (10,000 resamples):
+2958.0s 394 RF (tuned)                                   0.8948  [0.8839, 0.9054]
+2962.7s 395 XGB (tuned)                                  0.9185  [0.9087, 0.9283] ← OPTIMAL
+2967.3s 396 SVM (tuned)                                  0.8966  [0.8856, 0.9071]
+2971.9s 397 Voting(RF_XGB_SVM)[2:2:1]                    0.9126  [0.9025, 0.9224]
+2976.5s 398 Voting(RF_XGB_SVM)[2:1:2]                    0.9120  [0.9019, 0.9217]
+2981.0s 399 Voting(RF_XGB_SVM)[1:2:2]                    0.9156  [0.9058, 0.9250]
+2985.6s 400 Voting(RF_XGB_SVM)[1:2:1]                    0.9143  [0.9045, 0.9240]
+2990.1s 401 Voting(RF_XGB_SVM)[1:1:1]                    0.9154  [0.9058, 0.9250]
+2994.8s 402 Voting(RF_XGB_SVM)[2:1:1]                    0.9117  [0.9015, 0.9214]
+2999.4s 403 Voting(RF_XGB_SVM)[1:1:2]                    0.9117  [0.9015, 0.9217]
+2999.5s 404 Saved: Results/Bootstrap_CI.png
+2999.6s 405 Computing SHAP values for the BEST model (XGB (tuned))...
+3017.1s 406 Saved: Results/SHAP_Importance.png
+3017.1s 407 
+3017.1s 408 Top feature groups by SHAP:
+3017.1s 409 group
+3017.1s 410 Cross-Channel                 0.014049
+3017.1s 411 REM Micro-dynamics            0.013842
+3017.1s 412 Cross-Channel Connectivity    0.012399
+3017.1s 413 Nonlinear/Complexity          0.011589
+3017.1s 414 REM Activation                0.007824
+3017.1s 415 EEG-EMG Proxy                 0.007652
+3017.1s 416 Band Power                    0.007273
+3017.1s 417 STFT                          0.007259
+3017.1s 418 TKEO                          0.007065
+3017.1s 419 Fine-Grained Spectral         0.007055
+3017.1s 420 Spectral Entropy              0.006556
+3017.1s 421 Spindle/K-Complex             0.006466
+3017.1s 422 CWT/Wavelet                   0.005660
+3017.1s 423 Hilbert/Envelope              0.005207
+3017.1s 424 Hjorth                        0.005044
+3017.1s 425 Statistical                   0.004705
+3017.1s 426 Band Ratios                   0.004302
+3017.1s 427 Temporal                      0.003905
+3017.1s 428 Alpha Attenuation             0.003774
+3017.1s 429 Alpha Burst Dynamics          0.001748
+3017.3s 430 ✅ Deployment artifacts saved to /kaggle/working/deployment/
+3017.3s 431 best_model.pkl                      3.6 MB
+3017.3s 432 pipeline_config.json                0.0 MB
+3017.3s 433 scaler.pkl                          0.0 MB
+3017.3s 434 
+3017.3s 435 ==============================================================================
+3017.3s 436 MODEL CARD
+3017.3s 437 ==============================================================================
+3017.3s 438 Best model      : XGB (tuned)
+3017.3s 439 Hyperparameters : RF={'class_weight': 'balanced', 'max_depth': 30, 'max_features': 'sqrt', 'min_samples_leaf': 2, 'min_samples_split': 5, 'n_estimators': 200}
+3017.3s 440 XGB={'colsample_bytree': np.float64(0.7142892690820424), 'gamma': np.float64(0.1711331923216198), 'learning_rate': np.float64(0.11854182420439002), 'max_depth': 10, 'min_child_weight': 5, 'n_estimators': 407, 'reg_alpha': np.float64(0.22419603304121424), 'reg_lambda': np.float64(3.158768529556319), 'subsample': np.float64(0.8053629079823468)}
+3017.3s 441 SVM={'C': 100, 'gamma': 'scale', 'kernel': 'rbf'}
+3017.3s 442 Features        : 1198 (239 base x 5 ctx)
+3017.3s 443 Excluded groups : ['Alpha Dominance', 'EEG-EOG Proxy', 'Multi-Scale Entropy', 'Phase-Amplitude Coupling', 'Slow-Wave Morphology', 'Time Reversibility']
+3017.3s 444 Ablation removed (this run): (none)
+3017.3s 445 SMOTE           : off
+3017.3s 446 Augmentation    : CONFIGURED BUT SKIPPED (Force_Feature_Extract=False)
+3017.3s 447 Smoothing       : Raw (best model)
+3017.3s 448 Random seed     : 42
+3017.3s 449 
+3017.3s 450 DATA SPLIT STRATEGY
+3017.3s 451 epoch-level stratified split (NOT subject-level): all subjects' epochs pooled, then split 70/15/15 by epoch with class stratification. One subject is fully held out (never in train/val/test) for Part XV's zero-retrain check. Subject-independent generalisation should be read from leak-free GroupKFold CV / LOSO (Part XI) and the held-out subject (Part XV), NOT from the epoch-level test split below.
+3017.3s 452 
+3017.3s 453 DATASET SUMMARY
+3017.3s 454 Subjects loaded     : 21  (holdout subject id: 20)
+3017.3s 455 Total epochs        : 21,446  (dev pool, excl. holdout: 20,441)
+3017.3s 456 train   : 14,308 epochs (70.0% of dev pool)  {'W': 2284, 'N1': 868, 'N2': 6440, 'N3': 2087, 'REM': 2629}
+3017.3s 457 val     :  3,066 epochs (15.0% of dev pool)  {'W': 490, 'N1': 186, 'N2': 1380, 'N3': 447, 'REM': 563}
+3017.3s 458 test    :  3,067 epochs (15.0% of dev pool)  {'W': 490, 'N1': 186, 'N2': 1380, 'N3': 447, 'REM': 564}
+3017.3s 459 train (post-SMOTE+augmentation, what the model actually trains on): 15,523 epochs  {'W': 2284, 'N1': 2083, 'N2': 6440, 'N3': 2087, 'REM': 2629}
+3017.3s 460 holdout :  1,005 epochs (never used in train/val/test/tuning)  {'W': 246, 'N1': 39, 'N2': 539, 'N3': 4, 'REM': 177}
+3017.3s 461 
+3017.3s 462 GENERALISATION ESTIMATES  (trust these over epoch-level test for clinical claims)
+3017.3s 463 Epoch-level test (optimistic) : acc=0.9185  kappa=0.8849
+3017.3s 464 Leak-free GroupKFold [RF (tuned)]: acc=0.8437+-0.0250
+3017.3s 465 Leak-free GroupKFold [XGB (tuned)]: acc=0.8456+-0.0240
+3017.3s 466 True held-out subject (zero retrain) : see Part XV below -- updates this file when it runs
+3017.3s 467 ==============================================================================
+3017.5s 468 Part XV demo subject: subject 5 (random from dev pool, seed=30; NOTE: this subject WAS in the epoch-level train/val/test split)
+3017.5s 469 =================================================================
+3017.5s 470 Part XIV.5 — Final Model Training
+3017.5s 471 =================================================================
+3017.7s 472 Final training base: 19,771 epochs from 19 subjects
+3017.9s 473 Stage distribution : {'W': np.int64(3163), 'N1': np.int64(1210), 'N2': np.int64(8883), 'N3': np.int64(2892), 'REM': np.int64(3623)}
+3018.2s 474 ✅ Scaler fitted on 19,771 epochs
+3018.2s 475 FINAL_MODEL_SMOTE=False — training on natural distribution
+3018.2s 476 
+3018.2s 477 N1 check (final model): 1,210/19,771 = 0.061  (threshold=0.1)
+3018.2s 478 ⚠ N1 under-represented — targeted SVMSMOTE: 1,210 → 2,904 (2.4× boost, capped at majority 8,883)
+3142.2s 479 ✅ N1 targeted SMOTE applied: {'W': np.int64(3163), 'N1': np.int64(2904), 'N2': np.int64(8883), 'N3': np.int64(2892), 'REM': np.int64(3623)}
+3142.2s 480 Running signal augmentation for final model …
+3142.2s 481 Augmentation produced 0 rows — skipped
+3142.2s 482 Best model type: XGBClassifier
+3142.2s 483 Fitting final XGBClassifier on 21,465 rows …
+3519.0s 484 ✅ Final model fitted in 377s
+3519.0s 485 
+3519.0s 486 ✅ Final model saved → /kaggle/working/final_model
+3519.0s 487 (XV subject excluded: 5)
+3519.0s 488 =================================================================
+3519.4s 489 Deployment model: XGB (tuned) | 1198 features
+3519.4s 490 Using FINAL model from Part XIV.5: Final model (retrained, XV subject excluded)
+3519.4s 491 
+3519.4s 492 ══════════════════════════════════════════════════════
+3519.4s 493 Part XV — Held-Out Subject 5
+3519.4s 494 ══════════════════════════════════════════════════════
+3519.4s 495 Source       : subject 5 (random from dev pool, seed=30; NOTE: this subject WAS in the epoch-level train/val/test split)
+3519.4s 496 Feature src  : sliced from dev pool (subject_ids==5)
+3519.4s 497 Epochs       : 670  (5.58 h)
+3519.4s 498 Distribution : {'W': np.int64(101), 'N1': np.int64(30), 'N2': np.int64(317), 'N3': np.int64(89), 'REM': np.int64(133)}
+3519.4s 499 ℹ N1_SMOTE_ENABLED=True: SMOTE applied to TRAINING only — test/holdout data is untouched (correct behaviour)
+3519.4s 500 
+3519.4s 501 Scaled shape : (670, 1198)
+3519.4s 502 Raw accuracy : 0.9104  κ=0.8703
+3519.4s 503 
+3519.4s 504 ── Per-class mean posterior (classifier before HMM) ──
+3519.4s 505 W   : mean_P=0.1502  predicted=  99  true= 101
+3519.4s 506 N1  : mean_P=0.0505  predicted=  32  true=  30
+3519.4s 507 N2  : mean_P=0.4758  predicted= 326  true= 317
+3519.4s 508 N3  : mean_P=0.1278  predicted=  82  true=  89
+3519.4s 509 REM : mean_P=0.1958  predicted= 131  true= 133
+3519.4s 510 
+3519.4s 511 ── Smoother comparison (composite = 0.6·acc + 0.4·κ) ──
+3519.4s 512 Raw   : acc=0.9104  κ=0.8703  composite=0.8944
+3519.4s 513 HMM-smoothed: acc=0.9090  κ=0.8660  composite=0.8918
+3519.4s 514 → Using Raw  (smoothing HURT by 0.0026); if REM still 0: check mean_P diagnostics above; re-extract with SUBJECT_WISE_NORM=True for best fix
+3519.4s 515 
+3519.4s 516 ============================================================
+3519.4s 517 Part XV — Subject 5 (Raw)
+3519.4s 518 ============================================================
+3519.4s 519 Accuracy: 0.9104 | Kappa: 0.8703 | F1-macro: 0.8777
+3519.4s 520 precision    recall  f1-score   support
+3519.4s 521 
+3519.4s 522 W       0.97      0.95      0.96       101
+3519.4s 523 N1       0.69      0.73      0.71        30
+3519.4s 524 N2       0.91      0.93      0.92       317
+3519.4s 525 N3       0.93      0.85      0.89        89
+3519.4s 526 REM       0.92      0.90      0.91       133
+3519.4s 527 
+3519.4s 528 accuracy                           0.91       670
+3519.4s 529 macro avg       0.88      0.87      0.88       670
+3519.4s 530 weighted avg       0.91      0.91      0.91       670
+3519.4s 531 
+3520.0s 532 Saved: Results/Part_XV_—_Subject_5_(Raw)_CM.png
+3520.5s 533 Saved: Results/Hypnogram_PartXV_HeldOut.png
+3520.5s 534 
+3520.5s 535 Stage counts — Ground Truth vs Predicted:
+3520.5s 536 stage  true_count  true_min  true_pct  pred_count  pred_min  pred_pct  diff_count
+3520.5s 537 W         101      50.5      15.1          99      49.5      14.8          -2
+3520.5s 538 N1          30      15.0       4.5          32      16.0       4.8           2
+3520.5s 539 N2         317     158.5      47.3         326     163.0      48.7           9
+3520.5s 540 N3          89      44.5      13.3          82      41.0      12.2          -7
+3520.5s 541 REM         133      66.5      19.9         131      65.5      19.6          -2
+3520.5s 542 Largest single-stage discrepancy: 1.3% of the night
+3520.5s 543 
+3520.5s 544 Computing SHAP for the XV subject …
+3523.4s 545 Saved: Results/SHAP_PartXV_HeldOut.png
+3523.4s 546 
+3523.4s 547 ======================================================================
+3523.4s 548 PART XV — SUBJECT 5 FINAL SUMMARY
+3523.4s 549 ======================================================================
+3523.4s 550 Source   : subject 5 (random from dev pool, seed=30; NOTE: this subject WAS in the epoch-level train/val/test split)
+3523.4s 551 Model    : Final model (retrained, XV subject excluded)
+3523.4s 552 Smoother : HMM-smoothed
+3523.4s 553 Accuracy : 0.9104
+3523.4s 554 Kappa    : 0.8703
+3523.4s 555 F1 macro : 0.8777
+3523.4s 556 ======================================================================
+3523.4s 557 
+3523.4s 558 ✅ Model card updated: /kaggle/working/deployment/pipeline_config.json
+3523.7s 559 Dataset registry loaded: 7 datasets
+3523.7s 560 Sleep-EDF (train)     :  153 subjects | 100 Hz | Free — run: from mne.datasets.sleep_phys
+3523.7s 561 Haaglanden (HMC)      :  151 subjects | 256 Hz | Free — wget https://physionet.org/files/
+3523.7s 562 ISRUC-Sleep S1        :  100 subjects | 200 Hz | Free — see https://sleeptight.evc.ipn.pt
+3523.7s 563 ISRUC-Sleep III       :   10 subjects | 200 Hz | Free download — https://sleeptight.evc.i
+3523.7s 564 SHHS-1                : 5804 subjects | 125 Hz | Free NSRR account — register at https://
+3523.7s 565 MASS SS3              :   62 subjects | 256 Hz | Request at http://mass.gel.ulaval.ca
+3523.7s 566 CAP Sleep DB          :  108 subjects | 512 Hz | Free — wget https://physionet.org/files/
+3523.8s 567 
+3523.8s 568 📋 MANUAL DOWNLOAD INSTRUCTIONS:
+3523.8s 569 ======================================================================
+3523.8s 570 
+3523.8s 571 [Haaglanden (HMC)]
+3523.8s 572 Access  : Free — wget https://physionet.org/files/hmc-sleep-staging/1.1/
+3523.8s 573 Cmd     : wget -r -N -c -np --user YOUR_PHYSIONET_USER --password YOUR_PASSWORD https://physionet.org/files/hmc-sleep-staging/1.1/ -P /kaggle/working/HMC/
+3523.8s 574 Data dir: /kaggle/input/datasets/darshiman/manav-hagaland-sleep/physionet.org/files/hmc-sleep-staging/1.1/recordings
+3523.8s 575 
+3523.8s 576 [ISRUC-Sleep S1]
+3523.8s 577 Access  : Free — see https://sleeptight.evc.ipn.pt/ISRUC-Sleep/
+3523.8s 578 Cmd     : # Manual download from https://sleeptight.evc.ipn.pt/ISRUC-Sleep/
+3523.8s 579 Cmd     : # or Kaggle: kaggle datasets download -d kaggle/isruc-sleep-dataset
+3523.8s 580 Data dir: /kaggle/input/isruc-sleep/ISRUC_Sleep_subgroup1
+3523.8s 581 
+3523.8s 582 [ISRUC-Sleep III]
+3523.8s 583 Access  : Free download — https://sleeptight.evc.ipn.pt/ISRUC-Sleep/
+3523.8s 584 Data dir: /kaggle/input/datasets/sh1vmpatel/isruc-sleep/ISRUC-Sleep-III
+3523.8s 585 
+3523.8s 586 [SHHS-1]
+3523.8s 587 Access  : Free NSRR account — register at https://sleepdata.org
+3523.8s 588 Cmd     : # 1. Register at https://sleepdata.org
+3523.8s 589 Cmd     : # 2. gem install nsrr   (Ruby gem)
+3523.8s 590 Cmd     : # 3. nsrr download shhs/polysomnography --file-prefix=shhs1 --limit=20
+3523.8s 591 Data dir: /kaggle/input/shhs/shhs1
+3523.8s 592 
+3523.8s 593 [MASS SS3]
+3523.8s 594 Access  : Request at http://mass.gel.ulaval.ca
+3523.8s 595 Cmd     : # Register at http://mass.gel.ulaval.ca and request access by email
+3523.8s 596 Data dir: /kaggle/input/mass-sleep/MASS_SS3
+3523.8s 597 
+3523.8s 598 [CAP Sleep DB]
+3523.8s 599 Access  : Free — wget https://physionet.org/files/capslpdb/1.0.0/
+3523.8s 600 Cmd     : wget -r -N -c -np --user YOUR_USER --password YOUR_PASS https://physionet.org/files/capslpdb/1.0.0/ -P /kaggle/working/CAP/
+3523.8s 601 Data dir: /kaggle/input/cap-sleep-db/capslpdb
+3523.9s 602 ✅ Universal EDF loader defined
+3524.1s 603 [Sleep-EDF] Found 21 PSG+annotation pairs (EDF:21  TXT:0  STS:0)
+3524.1s 604 Sleep-EDF: 21 pairs detected
+3524.2s 605 ✅ Cross-dataset extractor defined
+3524.4s 606 
+3524.4s 607 ── Haaglanden (HMC) ──
+3526.8s 608 [Haaglanden (HMC)] Found 258 PSG+annotation pairs (EDF:258  TXT:0  STS:0)
+3526.8s 609 ⚠ -258 PSG file(s) unmatched — check for missing or misnamed annotation files in /kaggle/input/datasets/darshiman/manav-hagaland-sleep/physionet.org/files/hmc-sleep-staging/1.1/recordings
+3526.8s 610 [Haaglanden (HMC)] Processing 5 subjects...
+3527.0s 611 ✗ Cannot load PSG ._SN001.edf: Bad EDF file provided.
+3527.0s 612 ✗ Cannot load PSG ._SN002.edf: Bad EDF file provided.
+3527.0s 613 ✗ Cannot load PSG ._SN003.edf: Bad EDF file provided.
+3527.0s 614 ✗ Cannot load PSG ._SN004.edf: Bad EDF file provided.
+3527.0s 615 ✗ Cannot load PSG ._SN005.edf: Bad EDF file provided.
+3527.0s 616 [Haaglanden (HMC)] All subjects failed (5 errors)
+3527.0s 617 ⚠ Skipped (no data). Download first — see Part XVII.
+3527.0s 618 
+3527.0s 619 ── ISRUC-Sleep S1 ──
+3527.0s 620 ⚠ Directory not found: /kaggle/input/isruc-sleep/ISRUC_Sleep_subgroup1
+3527.0s 621 [ISRUC-Sleep S1] No data found — skipping
+3527.0s 622 ⚠ Skipped (no data). Download first — see Part XVII.
+3527.0s 623 
+3527.0s 624 ── ISRUC-Sleep III ──
+3527.0s 625 [ISRUC-Sleep III] Found 10 ISRUC-style subdir pairs
+3527.0s 626 [ISRUC-Sleep III] Processing 5 subjects...
+3527.0s 627 ✗ Cannot load PSG 1.rec: Only EDF files are supported, got rec.
+3527.0s 628 ✗ Cannot load PSG 10.rec: Only EDF files are supported, got rec.
+3527.0s 629 ✗ Cannot load PSG 2.rec: Only EDF files are supported, got rec.
+3527.0s 630 ✗ Cannot load PSG 3.rec: Only EDF files are supported, got rec.
+3527.0s 631 ✗ Cannot load PSG 4.rec: Only EDF files are supported, got rec.
+3527.0s 632 [ISRUC-Sleep III] All subjects failed (5 errors)
+3527.0s 633 ⚠ Skipped (no data). Download first — see Part XVII.
+3527.0s 634 
+3527.0s 635 ── SHHS-1 ──
+3527.0s 636 ⚠ Directory not found: /kaggle/input/shhs/shhs1
+3527.0s 637 [SHHS-1] No data found — skipping
+3527.0s 638 ⚠ Skipped (no data). Download first — see Part XVII.
+3527.0s 639 
+3527.0s 640 ── MASS SS3 ──
+3527.0s 641 ⚠ Directory not found: /kaggle/input/mass-sleep/MASS_SS3
+3527.0s 642 [MASS SS3] No data found — skipping
+3527.0s 643 ⚠ Skipped (no data). Download first — see Part XVII.
+3527.0s 644 
+3527.0s 645 ── CAP Sleep DB ──
+3527.0s 646 ⚠ Directory not found: /kaggle/input/cap-sleep-db/capslpdb
+3527.0s 647 [CAP Sleep DB] No data found — skipping
+3527.0s 648 ⚠ Skipped (no data). Download first — see Part XVII.
+3527.0s 649 
+3527.0s 650 ✅ Cross-dataset evaluation complete
+3527.0s 651 7 datasets evaluated | 6 skipped (no data)
+3527.0s 652 Skipped: ['Haaglanden (HMC)', 'ISRUC-Sleep S1', 'ISRUC-Sleep III', 'SHHS-1', 'MASS SS3', 'CAP Sleep DB']
+3527.1s 653 
+3527.1s 654 ==========================================================================================
+3527.1s 655 CROSS-DATASET PERFORMANCE SUMMARY
+3527.1s 656 ==========================================================================================
+3527.1s 657 Dataset Accuracy  Kappa F1 macro Epochs                                          Status
+3527.1s 658 Sleep-EDF (train) (TEST)   0.9185 0.8849   0.8771  3,067                                     ✅ Evaluated
+3527.1s 659 Haaglanden (HMC)        —      —        —      — ⬜ No data (Free — wget https://physionet.org/f)
+3527.1s 660 ISRUC-Sleep S1        —      —        —      — ⬜ No data (Free — see https://sleeptight.evc.i)
+3527.1s 661 ISRUC-Sleep III        —      —        —      — ⬜ No data (Free download — https://sleeptight.)
+3527.1s 662 SHHS-1        —      —        —      — ⬜ No data (Free NSRR account — register at htt)
+3527.1s 663 MASS SS3        —      —        —      — ⬜ No data (Request at http://mass.gel.ulaval.c)
+3527.1s 664 CAP Sleep DB        —      —        —      — ⬜ No data (Free — wget https://physionet.org/f)
+3527.1s 665 ==========================================================================================
+3527.8s 666 Saved: Results/CrossDataset_Metrics.png
+3528.2s 667 Saved: Results/CrossDataset_PerStage_F1.png
+3528.3s 668 Need at least 2 evaluated datasets for a radar comparison — download more data and re-run Part XX
+3528.6s 669 Saved: Results/CrossDataset_StageDistribution.png
+3528.7s 670 No external datasets evaluated yet — download data and re-run Part XX
+3528.8s 671 Per-subject normalisation function defined.
+3528.8s 672 
+3528.8s 673 Domain Adaptation Results (per-subject z-score + few-shot fine-tune):
+3528.8s 674 ===========================================================================
+3528.8s 675 Dataset                       Base acc  Z-norm acc  Fine-tune acc    Gain
+3528.8s 676 ---------------------------------------------------------------------------
+3528.8s 677 ===========================================================================
+3528.8s 678 No external datasets had data to adapt on. Run Part XX (with data downloaded) first.
+3529.1s 679 Domain adaptation code template ready — uncomment after downloading target dataset data.
+3529.2s 680 
+3529.2s 681 ══════════════════════════════════════════════════════════════════════════════════════════
+3529.2s 682 CROSS-DATASET VALIDATION — FINAL REPORT
+3529.2s 683 Model: trained on Sleep-EDF Cassette (20 subjects, 70% train split)
+3529.2s 684 ══════════════════════════════════════════════════════════════════════════════════════════
+3529.2s 685 Dataset N Epochs Accuracy  Kappa  F1-W F1-N1 F1-N2 F1-N3 F1-REM                                    Status
+3529.2s 686 Sleep-EDF (train) (TEST)    3,067   0.9185 0.8849 0.934 0.657 0.938 0.921  0.934                               ✅ Evaluated
+3529.2s 687 Haaglanden (HMC)        —        —      —     —     —     —     —      — No data  (Free — wget https://physionet.)
+3529.2s 688 ISRUC-Sleep S1        —        —      —     —     —     —     —      — No data  (Free — see https://sleeptight.)
+3529.2s 689 ISRUC-Sleep III        —        —      —     —     —     —     —      — No data  (Free download — https://sleept)
+3529.2s 690 SHHS-1        —        —      —     —     —     —     —      — No data  (Free NSRR account — register a)
+3529.2s 691 MASS SS3        —        —      —     —     —     —     —      — No data  (Request at http://mass.gel.ula)
+3529.2s 692 CAP Sleep DB        —        —      —     —     —     —     —      — No data  (Free — wget https://physionet.)
+3529.2s 693 ══════════════════════════════════════════════════════════════════════════════════════════
+3529.2s 694 
+3529.2s 695 📊 KEY FINDINGS:
+3529.2s 696 In-distribution  (Sleep-EDF test) : 0.9185
+3529.2s 697 Best OOD dataset  (Sleep-EDF (train) (TEST)) : 0.9185
+3529.2s 698 Worst OOD dataset (Sleep-EDF (train) (TEST)): 0.9185
+3529.2s 699 (No external/OOD datasets evaluated yet — download data via Part XVII and set RUN_CROSS_DATASET_VALIDATION=True to see a generalisation drop here.)
+3529.2s 700 
+3529.2s 701 Common causes of performance drop on external datasets:
+3529.2s 702 1. N1 stage: hardest to generalise (visually similar to W and N2)
+3529.2s 703 2. Different electrode placement → different alpha/delta amplitudes
+3529.2s 704 3. Clinical populations (ISRUC, CAP) vs healthy (Sleep-EDF)
+3529.2s 705 4. Different scorers (inter-rater variability ~80%)
+3529.2s 706 ══════════════════════════════════════════════════════════════════════════════════════════
+3535.2s 707 /usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+3535.2s 708 cells[i][c] = re.sub('\\\\\|', '|', cell)
+3535.4s 709 /usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+3535.4s 710 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+3536.2s 711 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+3536.7s 712 [NbConvertApp] Writing 509825 bytes to __notebook__.ipynb
+3539.9s 713 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+3542.4s 714 [NbConvertApp] Writing 1688837 bytes to __results__.html
